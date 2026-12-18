@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>VokabelTrainer</title>
+
+  <!-- iOS PWA Meta Tags (iPhone 16 Pro optimiert) -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Vokabeln" />
+  <meta name="theme-color" content="#0f172a" />
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- HEADER -->
+    <header class="app-header">
+      <button id="btn-back" class="icon-btn hidden" aria-label="Zurück">←</button>
+      <h1 id="header-title">Lern-Themen</h1>
+      <div class="header-spacer"></div>
+    </header>
+
+    <!-- SCREEN 1: START SCREEN -->
+    <main id="screen-start" class="screen active">
+      <p class="subtitle">Wähle ein Thema zum Lernen aus:</p>
+      <div class="topic-grid">
+        <button class="topic-card" data-topic="chinese">
+          <span class="topic-icon">🇨🇳</span>
+          <div class="topic-info">
+            <h2>Chinesisch (Mandarin)</h2>
+            <p id="vocab-status-text">Lade Vokabelstatus…</p>
+          </div>
+          <span class="chevron">›</span>
+        </button>
+      </div>
+
+      <div class="card sync-card">
+        <h3>Vokabel-Datenbank (Top 2000)</h3>
+        <p class="small-text">
+          Lädt die 2.000 häufigsten vereinfachten Mandarin-Vokabeln (Hanzi, Pinyin, Übersetzung) herunter und speichert sie dauerhaft im <code>localStorage</code>.
+        </p>
+        <button id="btn-download-vocab" class="btn secondary">2000 Vokabeln herunterladen</button>
+        <p id="download-feedback" class="feedback-text"></p>
+      </div>
+    </main>
+
+    <!-- SCREEN 2: CONFIG SCREEN -->
+    <main id="screen-config" class="screen">
+      <div class="card">
+        <h3>Abfrage-Richtung</h3>
+
+        <div class="form-group">
+          <label for="select-from">Gegeben (Anzeige):</label>
+          <select id="select-from">
+            <option value="hanzi">Mandarin Schriftzeichen (Hanzi)</option>
+            <option value="pinyin">Pinyin</option>
+            <option value="translation">Übersetzung</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="select-to">Gesucht (Eingabe):</label>
+          <select id="select-to">
+            <option value="translation" selected>Übersetzung</option>
+            <option value="pinyin">Pinyin</option>
+            <option value="hanzi">Mandarin Schriftzeichen (Hanzi)</option>
+          </select>
+        </div>
+        <p id="config-error" class="error-text hidden">Bitte wähle zwei unterschiedliche Optionen.</p>
+      </div>
+
+      <div class="card">
+        <h3>Umfang &amp; Startpunkt</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="input-start">Startpunkt (Rang ab):</label>
+            <input type="number" id="input-start" min="1" max="2000" value="1" inputmode="numeric" />
+          </div>
+          <div class="form-group">
+            <label for="input-count">Anzahl Vokabeln:</label>
+            <input type="number" id="input-count" min="1" max="500" value="20" inputmode="numeric" />
+          </div>
+        </div>
+        <p id="range-hint" class="small-text"></p>
+      </div>
+
+      <button id="btn-start-quiz" class="btn primary">Abfrage starten</button>
+    </main>
+
+    <!-- SCREEN 3: QUIZ SCREEN -->
+    <main id="screen-quiz" class="screen">
+      <div class="progress-bar-wrap">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+      <div class="quiz-meta">
+        <span id="quiz-counter">1 / 20</span>
+        <span id="quiz-rank">Rang #1</span>
+        <span id="quiz-score">Richtig: 0</span>
+      </div>
+
+      <div class="card prompt-card">
+        <span id="prompt-label" class="badge">Hanzi</span>
+        <div id="prompt-value" class="prompt-value">你好</div>
+      </div>
+
+      <form id="quiz-form" class="quiz-form" autocomplete="off">
+        <label id="answer-label" for="answer-input">Deine Antwort:</label>
+        <input
+          type="text"
+          id="answer-input"
+          placeholder="Antwort eingeben…"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        />
+        <button type="submit" id="btn-check" class="btn primary">Prüfen</button>
+      </form>
+
+      <div id="result-box" class="card result-box hidden">
+        <div id="result-status" class="result-status"></div>
+        <div id="result-details" class="result-details"></div>
+        <button id="btn-next" class="btn primary">Weiter</button>
+      </div>
+    </main>
+
+    <!-- SCREEN 4: SUMMARY SCREEN -->
+    <main id="screen-summary" class="screen">
+      <div class="card summary-card">
+        <h2>Abfrage beendet!</h2>
+        <div id="summary-score" class="big-score">18 / 20</div>
+        <p id="summary-percent" class="subtitle"></p>
+        <button id="btn-restart" class="btn primary">Neue Abfrage konfigurieren</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
