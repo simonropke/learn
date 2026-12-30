@@ -1,0 +1,213 @@
+{
+  "id": "nature",
+  "categories": [
+    {
+      "id": "pflanzen",
+      "title": "Pflanzen",
+      "layout": "photo-3",
+      "prompt": "photo",
+      "photoIcon": "🌿",
+      "targets": [
+        {
+          "field": "name",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Name eintippen…",
+      "items": [
+        {
+          "name": "Löwenzahn",
+          "wiki": "Gewöhnlicher_Löwenzahn"
+        },
+        {
+          "name": "Brennnessel",
+          "wiki": "Große_Brennnessel"
+        },
+        {
+          "name": "Gänseblümchen",
+          "wiki": "Gänseblümchen"
+        },
+        {
+          "name": "Klatschmohn, Mohn",
+          "wiki": "Klatschmohn"
+        },
+        {
+          "name": "Kornblume",
+          "wiki": "Kornblume"
+        },
+        {
+          "name": "Lavendel",
+          "wiki": "Echter_Lavendel"
+        },
+        {
+          "name": "Kamille",
+          "wiki": "Echte_Kamille"
+        },
+        {
+          "name": "Sonnenblume",
+          "wiki": "Sonnenblume"
+        },
+        {
+          "name": "Tulpe",
+          "wiki": "Tulpen"
+        },
+        {
+          "name": "Narzisse, Osterglocke",
+          "wiki": "Gelbe_Narzisse"
+        },
+        {
+          "name": "Maiglöckchen",
+          "wiki": "Maiglöckchen"
+        },
+        {
+          "name": "Bärlauch",
+          "wiki": "Bärlauch"
+        },
+        {
+          "name": "Efeu",
+          "wiki": "Gemeiner_Efeu"
+        },
+        {
+          "name": "Holunder",
+          "wiki": "Schwarzer_Holunder"
+        }
+      ]
+    },
+    {
+      "id": "baeume",
+      "title": "Bäume",
+      "layout": "photo-3",
+      "prompt": "photo",
+      "photoIcon": "🌿",
+      "targets": [
+        {
+          "field": "name",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Name eintippen…",
+      "items": [
+        {
+          "name": "Eiche, Stieleiche",
+          "wiki": "Stieleiche"
+        },
+        {
+          "name": "Buche, Rotbuche",
+          "wiki": "Rotbuche"
+        },
+        {
+          "name": "Birke",
+          "wiki": "Hänge-Birke"
+        },
+        {
+          "name": "Ahorn, Bergahorn",
+          "wiki": "Berg-Ahorn"
+        },
+        {
+          "name": "Linde",
+          "wiki": "Sommerlinde"
+        },
+        {
+          "name": "Kastanie, Rosskastanie",
+          "wiki": "Gewöhnliche_Rosskastanie"
+        },
+        {
+          "name": "Fichte",
+          "wiki": "Gemeine_Fichte"
+        },
+        {
+          "name": "Kiefer, Waldkiefer",
+          "wiki": "Waldkiefer"
+        },
+        {
+          "name": "Tanne, Weißtanne",
+          "wiki": "Weiß-Tanne"
+        },
+        {
+          "name": "Lärche",
+          "wiki": "Europäische_Lärche"
+        },
+        {
+          "name": "Weide, Trauerweide",
+          "wiki": "Trauerweide"
+        },
+        {
+          "name": "Esche",
+          "wiki": "Gemeine_Esche"
+        },
+        {
+          "name": "Erle",
+          "wiki": "Schwarz-Erle"
+        },
+        {
+          "name": "Ginkgo",
+          "wiki": "Ginkgo"
+        }
+      ]
+    },
+    {
+      "id": "pilze",
+      "title": "Pilze",
+      "layout": "photo-3",
+      "prompt": "photo",
+      "photoIcon": "🌿",
+      "targets": [
+        {
+          "field": "name",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Name eintippen…",
+      "items": [
+        {
+          "name": "Steinpilz",
+          "wiki": "Gemeiner_Steinpilz"
+        },
+        {
+          "name": "Pfifferling",
+          "wiki": "Echter_Pfifferling"
+        },
+        {
+          "name": "Fliegenpilz",
+          "wiki": "Fliegenpilz"
+        },
+        {
+          "name": "Knollenblätterpilz",
+          "wiki": "Grüner_Knollenblätterpilz"
+        },
+        {
+          "name": "Champignon",
+          "wiki": "Wiesen-Champignon"
+        },
+        {
+          "name": "Maronenröhrling, Marone",
+          "wiki": "Maronen-Röhrling"
+        },
+        {
+          "name": "Parasol, Riesenschirmling",
+          "wiki": "Gemeiner_Riesenschirmling"
+        },
+        {
+          "name": "Hallimasch",
+          "wiki": "Honiggelber_Hallimasch"
+        },
+        {
+          "name": "Morchel, Speisemorchel",
+          "wiki": "Speise-Morchel"
+        },
+        {
+          "name": "Austernseitling, Austernpilz",
+          "wiki": "Austern-Seitling"
+        },
+        {
+          "name": "Bovist, Riesenbovist",
+          "wiki": "Riesenbovist"
+        },
+        {
+          "name": "Krause Glucke",
+          "wiki": "Krause_Glucke"
+        }
+      ]
+    }
+  ]
+}

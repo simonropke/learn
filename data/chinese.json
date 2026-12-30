@@ -1,0 +1,1913 @@
+{
+  "id": "chinese",
+  "categories": [
+    {
+      "id": "zahlen",
+      "title": "Zahlen",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "零",
+          "pinyin": "líng",
+          "de": "null, 0"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "de": "eins, 1"
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "de": "zwei, 2"
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng",
+          "de": "zwei, beide, 2"
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān",
+          "de": "drei, 3"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "de": "vier, 4"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "de": "fünf, 5"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "de": "sechs, 6"
+        },
+        {
+          "hanzi": "七",
+          "pinyin": "qī",
+          "de": "sieben, 7"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "de": "acht, 8"
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "de": "neun, 9"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí",
+          "de": "zehn, 10"
+        },
+        {
+          "hanzi": "百",
+          "pinyin": "bǎi",
+          "de": "hundert, 100"
+        },
+        {
+          "hanzi": "千",
+          "pinyin": "qiān",
+          "de": "tausend, 1000"
+        },
+        {
+          "hanzi": "万",
+          "pinyin": "wàn",
+          "de": "zehntausend, 10000"
+        },
+        {
+          "hanzi": "第一",
+          "pinyin": "dì yī",
+          "de": "erste, erster, erstes"
+        }
+      ]
+    },
+    {
+      "id": "zaehlwoerter",
+      "title": "Zählwörter",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "个",
+          "pinyin": "gè",
+          "de": "Stück, allgemein"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn",
+          "de": "Buch, Band"
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi",
+          "de": "Tasse, Glas"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài",
+          "de": "Stück, Yuan"
+        },
+        {
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "de": "Lebensjahr, Jahre alt"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn",
+          "de": "Kleidungsstück, Sache"
+        },
+        {
+          "hanzi": "张",
+          "pinyin": "zhāng",
+          "de": "Blatt, flach"
+        },
+        {
+          "hanzi": "条",
+          "pinyin": "tiáo",
+          "de": "lang, schmal"
+        },
+        {
+          "hanzi": "只",
+          "pinyin": "zhī",
+          "de": "Tier, einzeln"
+        },
+        {
+          "hanzi": "次",
+          "pinyin": "cì",
+          "de": "Mal"
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "de": "einige, paar"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "de": "Uhr, bisschen, Punkt"
+        },
+        {
+          "hanzi": "分",
+          "pinyin": "fēn",
+          "de": "Minute, Punkt"
+        },
+        {
+          "hanzi": "双",
+          "pinyin": "shuāng",
+          "de": "Paar"
+        }
+      ]
+    },
+    {
+      "id": "datum_zeit",
+      "title": "Datum & Zeit",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "年",
+          "pinyin": "nián",
+          "de": "Jahr"
+        },
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "de": "Monat, Mond"
+        },
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "de": "Tag, Sonne"
+        },
+        {
+          "hanzi": "号",
+          "pinyin": "hào",
+          "de": "Datum, Nummer"
+        },
+        {
+          "hanzi": "星期",
+          "pinyin": "xīngqī",
+          "de": "Woche"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "de": "heute"
+        },
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "de": "morgen"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "de": "gestern"
+        },
+        {
+          "hanzi": "今年",
+          "pinyin": "jīnnián",
+          "de": "dieses Jahr"
+        },
+        {
+          "hanzi": "去年",
+          "pinyin": "qùnián",
+          "de": "letztes Jahr"
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài",
+          "de": "jetzt"
+        },
+        {
+          "hanzi": "时候",
+          "pinyin": "shíhou",
+          "de": "Zeit, Zeitpunkt"
+        },
+        {
+          "hanzi": "时间",
+          "pinyin": "shíjiān",
+          "de": "Zeit"
+        },
+        {
+          "hanzi": "小时",
+          "pinyin": "xiǎoshí",
+          "de": "Stunde"
+        },
+        {
+          "hanzi": "分钟",
+          "pinyin": "fēnzhōng",
+          "de": "Minute"
+        },
+        {
+          "hanzi": "早上",
+          "pinyin": "zǎoshang",
+          "de": "Morgen, morgens"
+        },
+        {
+          "hanzi": "上午",
+          "pinyin": "shàngwǔ",
+          "de": "Vormittag"
+        },
+        {
+          "hanzi": "中午",
+          "pinyin": "zhōngwǔ",
+          "de": "Mittag"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ",
+          "de": "Nachmittag"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang",
+          "de": "Abend, abends"
+        }
+      ]
+    },
+    {
+      "id": "personen_familie",
+      "title": "Personen & Familie",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "de": "Mensch, Person"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "de": "Familie, Zuhause"
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bàba",
+          "de": "Vater, Papa"
+        },
+        {
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "de": "Mutter, Mama"
+        },
+        {
+          "hanzi": "儿子",
+          "pinyin": "érzi",
+          "de": "Sohn"
+        },
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ'ér",
+          "de": "Tochter"
+        },
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gēge",
+          "de": "älterer Bruder, Bruder"
+        },
+        {
+          "hanzi": "弟弟",
+          "pinyin": "dìdi",
+          "de": "jüngerer Bruder, Bruder"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiějie",
+          "de": "ältere Schwester, Schwester"
+        },
+        {
+          "hanzi": "妹妹",
+          "pinyin": "mèimei",
+          "de": "jüngere Schwester, Schwester"
+        },
+        {
+          "hanzi": "丈夫",
+          "pinyin": "zhàngfu",
+          "de": "Ehemann, Mann"
+        },
+        {
+          "hanzi": "妻子",
+          "pinyin": "qīzi",
+          "de": "Ehefrau, Frau"
+        },
+        {
+          "hanzi": "孩子",
+          "pinyin": "háizi",
+          "de": "Kind"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "de": "Freund, Freundin"
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "de": "Lehrer, Lehrerin"
+        },
+        {
+          "hanzi": "学生",
+          "pinyin": "xuésheng",
+          "de": "Schüler, Student"
+        },
+        {
+          "hanzi": "同学",
+          "pinyin": "tóngxué",
+          "de": "Mitschüler, Kommilitone"
+        },
+        {
+          "hanzi": "医生",
+          "pinyin": "yīshēng",
+          "de": "Arzt, Ärztin"
+        },
+        {
+          "hanzi": "先生",
+          "pinyin": "xiānsheng",
+          "de": "Herr"
+        },
+        {
+          "hanzi": "小姐",
+          "pinyin": "xiǎojiě",
+          "de": "Fräulein, Frau"
+        }
+      ]
+    },
+    {
+      "id": "pronomen_fragen",
+      "title": "Pronomen & Fragen",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "de": "ich"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "de": "du"
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín",
+          "de": "Sie"
+        },
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "de": "er"
+        },
+        {
+          "hanzi": "她",
+          "pinyin": "tā",
+          "de": "sie"
+        },
+        {
+          "hanzi": "它",
+          "pinyin": "tā",
+          "de": "es"
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen",
+          "de": "wir"
+        },
+        {
+          "hanzi": "大家",
+          "pinyin": "dàjiā",
+          "de": "alle, jeder"
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "de": "dies, dieser, diese"
+        },
+        {
+          "hanzi": "那",
+          "pinyin": "nà",
+          "de": "das, jener, jene"
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi",
+          "de": "wer"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "de": "was"
+        },
+        {
+          "hanzi": "哪",
+          "pinyin": "nǎ",
+          "de": "welcher, welche, welches"
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎr",
+          "de": "wo"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "de": "wie viele, einige"
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "de": "wie"
+        },
+        {
+          "hanzi": "为什么",
+          "pinyin": "wèishénme",
+          "de": "warum"
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "de": "wie viel"
+        }
+      ]
+    },
+    {
+      "id": "begruessung",
+      "title": "Begrüßung & Höflichkeit",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "你好",
+          "pinyin": "nǐ hǎo",
+          "de": "hallo"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "de": "danke"
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "de": "bitte, gern geschehen"
+        },
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "de": "Entschuldigung, tut mir leid"
+        },
+        {
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "de": "macht nichts, kein Problem"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "de": "tschüss, auf Wiedersehen"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "de": "bitte, einladen"
+        },
+        {
+          "hanzi": "喂",
+          "pinyin": "wèi",
+          "de": "hallo (Telefon)"
+        },
+        {
+          "hanzi": "欢迎",
+          "pinyin": "huānyíng",
+          "de": "willkommen"
+        },
+        {
+          "hanzi": "生日",
+          "pinyin": "shēngrì",
+          "de": "Geburtstag"
+        },
+        {
+          "hanzi": "快乐",
+          "pinyin": "kuàilè",
+          "de": "fröhlich, glücklich"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míngzi",
+          "de": "Name"
+        }
+      ]
+    },
+    {
+      "id": "verben_1",
+      "title": "Verben 1 – Alltag",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "de": "sein"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "de": "haben"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "de": "sein, sich befinden, in"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "de": "machen, tun"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "de": "essen"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "de": "trinken"
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuìjiào",
+          "de": "schlafen"
+        },
+        {
+          "hanzi": "起床",
+          "pinyin": "qǐchuáng",
+          "de": "aufstehen"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "de": "arbeiten, Arbeit"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "de": "lernen, studieren"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "de": "sehen, schauen, lesen"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "de": "hören, zuhören"
+        },
+        {
+          "hanzi": "说",
+          "pinyin": "shuō",
+          "de": "sprechen, sagen"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "de": "lesen"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "de": "schreiben"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "de": "kaufen"
+        },
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "de": "verkaufen"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "de": "wohnen, leben"
+        },
+        {
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "de": "tragen, anziehen"
+        },
+        {
+          "hanzi": "洗",
+          "pinyin": "xǐ",
+          "de": "waschen"
+        }
+      ]
+    },
+    {
+      "id": "verben_2",
+      "title": "Verben 2 – Bewegung",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "de": "kommen"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "de": "gehen"
+        },
+        {
+          "hanzi": "回",
+          "pinyin": "huí",
+          "de": "zurückkehren, zurückgehen"
+        },
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu",
+          "de": "gehen, laufen"
+        },
+        {
+          "hanzi": "跑",
+          "pinyin": "pǎo",
+          "de": "rennen, laufen"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "de": "sitzen, fahren"
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "de": "öffnen, fahren"
+        },
+        {
+          "hanzi": "关",
+          "pinyin": "guān",
+          "de": "schließen, ausmachen"
+        },
+        {
+          "hanzi": "进",
+          "pinyin": "jìn",
+          "de": "hineingehen, eintreten"
+        },
+        {
+          "hanzi": "出",
+          "pinyin": "chū",
+          "de": "hinausgehen, herauskommen"
+        },
+        {
+          "hanzi": "到",
+          "pinyin": "dào",
+          "de": "ankommen, erreichen"
+        },
+        {
+          "hanzi": "上",
+          "pinyin": "shàng",
+          "de": "hinaufgehen, einsteigen"
+        },
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "de": "hinuntergehen, aussteigen"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "de": "warten"
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "de": "suchen"
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "de": "geben"
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng",
+          "de": "schenken, bringen"
+        },
+        {
+          "hanzi": "玩",
+          "pinyin": "wán",
+          "de": "spielen, Spaß haben"
+        },
+        {
+          "hanzi": "旅游",
+          "pinyin": "lǚyóu",
+          "de": "reisen"
+        },
+        {
+          "hanzi": "运动",
+          "pinyin": "yùndòng",
+          "de": "Sport treiben, Sport"
+        }
+      ]
+    },
+    {
+      "id": "verben_3",
+      "title": "Verben 3 – Denken & Reden",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "de": "heißen, rufen"
+        },
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "de": "denken, möchten, vermissen"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào",
+          "de": "wollen, brauchen"
+        },
+        {
+          "hanzi": "喜欢",
+          "pinyin": "xǐhuan",
+          "de": "mögen"
+        },
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "de": "lieben"
+        },
+        {
+          "hanzi": "知道",
+          "pinyin": "zhīdào",
+          "de": "wissen"
+        },
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi",
+          "de": "kennen, kennenlernen"
+        },
+        {
+          "hanzi": "觉得",
+          "pinyin": "juéde",
+          "de": "finden, meinen, fühlen"
+        },
+        {
+          "hanzi": "希望",
+          "pinyin": "xīwàng",
+          "de": "hoffen, Hoffnung"
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "de": "fragen"
+        },
+        {
+          "hanzi": "回答",
+          "pinyin": "huídá",
+          "de": "antworten, Antwort"
+        },
+        {
+          "hanzi": "告诉",
+          "pinyin": "gàosu",
+          "de": "erzählen, sagen"
+        },
+        {
+          "hanzi": "帮助",
+          "pinyin": "bāngzhù",
+          "de": "helfen, Hilfe"
+        },
+        {
+          "hanzi": "准备",
+          "pinyin": "zhǔnbèi",
+          "de": "vorbereiten"
+        },
+        {
+          "hanzi": "开始",
+          "pinyin": "kāishǐ",
+          "de": "beginnen, anfangen"
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào",
+          "de": "vorstellen"
+        },
+        {
+          "hanzi": "会",
+          "pinyin": "huì",
+          "de": "können, werden"
+        },
+        {
+          "hanzi": "能",
+          "pinyin": "néng",
+          "de": "können, fähig sein"
+        },
+        {
+          "hanzi": "可以",
+          "pinyin": "kěyǐ",
+          "de": "können, dürfen"
+        },
+        {
+          "hanzi": "懂",
+          "pinyin": "dǒng",
+          "de": "verstehen"
+        }
+      ]
+    },
+    {
+      "id": "adjektive_1",
+      "title": "Adjektive 1 – Eigenschaften",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "de": "gut"
+        },
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "de": "groß"
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "de": "klein"
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "de": "viel"
+        },
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "de": "wenig"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "de": "hoch, groß"
+        },
+        {
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "de": "lang"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "de": "neu"
+        },
+        {
+          "hanzi": "旧",
+          "pinyin": "jiù",
+          "de": "alt"
+        },
+        {
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "de": "schnell"
+        },
+        {
+          "hanzi": "慢",
+          "pinyin": "màn",
+          "de": "langsam"
+        },
+        {
+          "hanzi": "远",
+          "pinyin": "yuǎn",
+          "de": "weit, entfernt"
+        },
+        {
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "de": "nah"
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "de": "teuer"
+        },
+        {
+          "hanzi": "便宜",
+          "pinyin": "piányi",
+          "de": "billig, günstig"
+        },
+        {
+          "hanzi": "难",
+          "pinyin": "nán",
+          "de": "schwer, schwierig"
+        },
+        {
+          "hanzi": "容易",
+          "pinyin": "róngyì",
+          "de": "einfach, leicht"
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "de": "richtig"
+        },
+        {
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "de": "falsch"
+        },
+        {
+          "hanzi": "真",
+          "pinyin": "zhēn",
+          "de": "echt, wirklich"
+        }
+      ]
+    },
+    {
+      "id": "adjektive_2",
+      "title": "Adjektive 2 – Gefühle",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "de": "froh, glücklich"
+        },
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piàoliang",
+          "de": "hübsch, schön"
+        },
+        {
+          "hanzi": "好吃",
+          "pinyin": "hǎochī",
+          "de": "lecker"
+        },
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "de": "beschäftigt"
+        },
+        {
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "de": "müde"
+        },
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "de": "kalt"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "de": "heiß"
+        },
+        {
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "de": "früh"
+        },
+        {
+          "hanzi": "晚",
+          "pinyin": "wǎn",
+          "de": "spät"
+        },
+        {
+          "hanzi": "晴",
+          "pinyin": "qíng",
+          "de": "sonnig, klar"
+        },
+        {
+          "hanzi": "阴",
+          "pinyin": "yīn",
+          "de": "bewölkt"
+        },
+        {
+          "hanzi": "生病",
+          "pinyin": "shēngbìng",
+          "de": "krank, krank werden"
+        },
+        {
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "de": "ausruhen, Pause"
+        },
+        {
+          "hanzi": "有意思",
+          "pinyin": "yǒu yìsi",
+          "de": "interessant"
+        },
+        {
+          "hanzi": "一样",
+          "pinyin": "yíyàng",
+          "de": "gleich, derselbe"
+        },
+        {
+          "hanzi": "重要",
+          "pinyin": "zhòngyào",
+          "de": "wichtig"
+        }
+      ]
+    },
+    {
+      "id": "essen_trinken",
+      "title": "Essen & Trinken",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "de": "Wasser"
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "de": "Tee"
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "de": "Kaffee"
+        },
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niúnǎi",
+          "de": "Milch"
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "de": "Reis"
+        },
+        {
+          "hanzi": "面条",
+          "pinyin": "miàntiáo",
+          "de": "Nudeln"
+        },
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "de": "Gemüse, Gericht"
+        },
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐguǒ",
+          "de": "Obst, Früchte"
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "de": "Apfel"
+        },
+        {
+          "hanzi": "西瓜",
+          "pinyin": "xīguā",
+          "de": "Wassermelone"
+        },
+        {
+          "hanzi": "鸡蛋",
+          "pinyin": "jīdàn",
+          "de": "Ei"
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "de": "Fisch"
+        },
+        {
+          "hanzi": "羊肉",
+          "pinyin": "yángròu",
+          "de": "Lammfleisch"
+        },
+        {
+          "hanzi": "饭店",
+          "pinyin": "fàndiàn",
+          "de": "Restaurant, Hotel"
+        },
+        {
+          "hanzi": "早饭",
+          "pinyin": "zǎofàn",
+          "de": "Frühstück"
+        },
+        {
+          "hanzi": "午饭",
+          "pinyin": "wǔfàn",
+          "de": "Mittagessen"
+        },
+        {
+          "hanzi": "晚饭",
+          "pinyin": "wǎnfàn",
+          "de": "Abendessen"
+        },
+        {
+          "hanzi": "药",
+          "pinyin": "yào",
+          "de": "Medizin, Medikament"
+        }
+      ]
+    },
+    {
+      "id": "orte_gebaeude",
+      "title": "Orte & Gebäude",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "de": "China"
+        },
+        {
+          "hanzi": "北京",
+          "pinyin": "Běijīng",
+          "de": "Peking, Beijing"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào",
+          "de": "Schule"
+        },
+        {
+          "hanzi": "教室",
+          "pinyin": "jiàoshì",
+          "de": "Klassenzimmer"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "yīyuàn",
+          "de": "Krankenhaus"
+        },
+        {
+          "hanzi": "商店",
+          "pinyin": "shāngdiàn",
+          "de": "Laden, Geschäft"
+        },
+        {
+          "hanzi": "公司",
+          "pinyin": "gōngsī",
+          "de": "Firma, Unternehmen"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "de": "Zimmer"
+        },
+        {
+          "hanzi": "机场",
+          "pinyin": "jīchǎng",
+          "de": "Flughafen"
+        },
+        {
+          "hanzi": "火车站",
+          "pinyin": "huǒchēzhàn",
+          "de": "Bahnhof"
+        },
+        {
+          "hanzi": "路",
+          "pinyin": "lù",
+          "de": "Straße, Weg"
+        },
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "de": "Tür, Tor"
+        },
+        {
+          "hanzi": "电影院",
+          "pinyin": "diànyǐngyuàn",
+          "de": "Kino"
+        },
+        {
+          "hanzi": "公园",
+          "pinyin": "gōngyuán",
+          "de": "Park"
+        },
+        {
+          "hanzi": "银行",
+          "pinyin": "yínháng",
+          "de": "Bank"
+        },
+        {
+          "hanzi": "超市",
+          "pinyin": "chāoshì",
+          "de": "Supermarkt"
+        }
+      ]
+    },
+    {
+      "id": "richtungen",
+      "title": "Richtungen & Position",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "前面",
+          "pinyin": "qiánmiàn",
+          "de": "vorne"
+        },
+        {
+          "hanzi": "后面",
+          "pinyin": "hòumiàn",
+          "de": "hinten"
+        },
+        {
+          "hanzi": "左边",
+          "pinyin": "zuǒbian",
+          "de": "links"
+        },
+        {
+          "hanzi": "右边",
+          "pinyin": "yòubian",
+          "de": "rechts"
+        },
+        {
+          "hanzi": "上面",
+          "pinyin": "shàngmiàn",
+          "de": "oben"
+        },
+        {
+          "hanzi": "下面",
+          "pinyin": "xiàmiàn",
+          "de": "unten"
+        },
+        {
+          "hanzi": "里面",
+          "pinyin": "lǐmiàn",
+          "de": "innen, drinnen"
+        },
+        {
+          "hanzi": "外面",
+          "pinyin": "wàimiàn",
+          "de": "außen, draußen"
+        },
+        {
+          "hanzi": "旁边",
+          "pinyin": "pángbiān",
+          "de": "neben, daneben"
+        },
+        {
+          "hanzi": "中间",
+          "pinyin": "zhōngjiān",
+          "de": "Mitte, dazwischen"
+        },
+        {
+          "hanzi": "东",
+          "pinyin": "dōng",
+          "de": "Osten"
+        },
+        {
+          "hanzi": "西",
+          "pinyin": "xī",
+          "de": "Westen"
+        },
+        {
+          "hanzi": "南",
+          "pinyin": "nán",
+          "de": "Süden"
+        },
+        {
+          "hanzi": "北",
+          "pinyin": "běi",
+          "de": "Norden"
+        }
+      ]
+    },
+    {
+      "id": "verkehr_reisen",
+      "title": "Verkehr & Reisen",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēijī",
+          "de": "Flugzeug"
+        },
+        {
+          "hanzi": "火车",
+          "pinyin": "huǒchē",
+          "de": "Zug"
+        },
+        {
+          "hanzi": "出租车",
+          "pinyin": "chūzūchē",
+          "de": "Taxi"
+        },
+        {
+          "hanzi": "公共汽车",
+          "pinyin": "gōnggòng qìchē",
+          "de": "Bus"
+        },
+        {
+          "hanzi": "自行车",
+          "pinyin": "zìxíngchē",
+          "de": "Fahrrad"
+        },
+        {
+          "hanzi": "船",
+          "pinyin": "chuán",
+          "de": "Schiff, Boot"
+        },
+        {
+          "hanzi": "票",
+          "pinyin": "piào",
+          "de": "Ticket, Fahrkarte"
+        },
+        {
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "de": "U-Bahn"
+        },
+        {
+          "hanzi": "地图",
+          "pinyin": "dìtú",
+          "de": "Karte, Landkarte"
+        },
+        {
+          "hanzi": "护照",
+          "pinyin": "hùzhào",
+          "de": "Reisepass, Pass"
+        }
+      ]
+    },
+    {
+      "id": "alltag_dinge",
+      "title": "Alltag & Gegenstände",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "东西",
+          "pinyin": "dōngxi",
+          "de": "Ding, Sache"
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "qián",
+          "de": "Geld"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "de": "Buch"
+        },
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi",
+          "de": "Tisch"
+        },
+        {
+          "hanzi": "椅子",
+          "pinyin": "yǐzi",
+          "de": "Stuhl"
+        },
+        {
+          "hanzi": "杯子",
+          "pinyin": "bēizi",
+          "de": "Tasse, Becher"
+        },
+        {
+          "hanzi": "衣服",
+          "pinyin": "yīfu",
+          "de": "Kleidung"
+        },
+        {
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo",
+          "de": "Computer"
+        },
+        {
+          "hanzi": "电视",
+          "pinyin": "diànshì",
+          "de": "Fernseher"
+        },
+        {
+          "hanzi": "电影",
+          "pinyin": "diànyǐng",
+          "de": "Film"
+        },
+        {
+          "hanzi": "电话",
+          "pinyin": "diànhuà",
+          "de": "Telefon"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī",
+          "de": "Handy, Smartphone"
+        },
+        {
+          "hanzi": "手表",
+          "pinyin": "shǒubiǎo",
+          "de": "Armbanduhr, Uhr"
+        },
+        {
+          "hanzi": "报纸",
+          "pinyin": "bàozhǐ",
+          "de": "Zeitung"
+        },
+        {
+          "hanzi": "铅笔",
+          "pinyin": "qiānbǐ",
+          "de": "Bleistift"
+        },
+        {
+          "hanzi": "问题",
+          "pinyin": "wèntí",
+          "de": "Frage, Problem"
+        },
+        {
+          "hanzi": "事情",
+          "pinyin": "shìqing",
+          "de": "Angelegenheit, Sache"
+        },
+        {
+          "hanzi": "意思",
+          "pinyin": "yìsi",
+          "de": "Bedeutung, Sinn"
+        }
+      ]
+    },
+    {
+      "id": "wetter_natur",
+      "title": "Wetter, Natur & Farben",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "天气",
+          "pinyin": "tiānqì",
+          "de": "Wetter"
+        },
+        {
+          "hanzi": "下雨",
+          "pinyin": "xiàyǔ",
+          "de": "regnen, Regen"
+        },
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "de": "Schnee"
+        },
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "de": "Wind"
+        },
+        {
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "de": "Katze"
+        },
+        {
+          "hanzi": "狗",
+          "pinyin": "gǒu",
+          "de": "Hund"
+        },
+        {
+          "hanzi": "颜色",
+          "pinyin": "yánsè",
+          "de": "Farbe"
+        },
+        {
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "de": "rot"
+        },
+        {
+          "hanzi": "白",
+          "pinyin": "bái",
+          "de": "weiß"
+        },
+        {
+          "hanzi": "黑",
+          "pinyin": "hēi",
+          "de": "schwarz"
+        },
+        {
+          "hanzi": "蓝",
+          "pinyin": "lán",
+          "de": "blau"
+        },
+        {
+          "hanzi": "绿",
+          "pinyin": "lǜ",
+          "de": "grün"
+        },
+        {
+          "hanzi": "黄",
+          "pinyin": "huáng",
+          "de": "gelb"
+        },
+        {
+          "hanzi": "山",
+          "pinyin": "shān",
+          "de": "Berg"
+        }
+      ]
+    },
+    {
+      "id": "partikeln_adverbien",
+      "title": "Partikeln & Adverbien",
+      "layout": "grid-4",
+      "prompt": "hanzi",
+      "promptLarge": true,
+      "targets": [
+        {
+          "field": "pinyin",
+          "match": "pinyin",
+          "style": "pinyin-line"
+        },
+        {
+          "field": "de",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Pinyin oder Deutsch eintippen…",
+      "items": [
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "de": "von, Possessivpartikel"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "de": "Vergangenheit, fertig"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "de": "Fragepartikel"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "de": "und, Fragepartikel"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "de": "nicht, nein"
+        },
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "de": "nicht, kein"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "de": "sehr"
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài",
+          "de": "zu, sehr"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "de": "alle, beide"
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě",
+          "de": "auch"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé",
+          "de": "und"
+        },
+        {
+          "hanzi": "因为",
+          "pinyin": "yīnwèi",
+          "de": "weil"
+        },
+        {
+          "hanzi": "所以",
+          "pinyin": "suǒyǐ",
+          "de": "deshalb, daher"
+        },
+        {
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "de": "aber"
+        },
+        {
+          "hanzi": "已经",
+          "pinyin": "yǐjīng",
+          "de": "schon, bereits"
+        },
+        {
+          "hanzi": "一起",
+          "pinyin": "yìqǐ",
+          "de": "zusammen, gemeinsam"
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēicháng",
+          "de": "sehr, äußerst"
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái",
+          "de": "noch"
+        },
+        {
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "de": "schon, sofort, dann"
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "de": "am meisten"
+        }
+      ]
+    }
+  ]
+}

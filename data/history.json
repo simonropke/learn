@@ -1,0 +1,444 @@
+{
+  "id": "history",
+  "categories": [
+    {
+      "id": "antike_neuzeit",
+      "title": "Antike bis Frühe Neuzeit",
+      "layout": "grid-4",
+      "dynamicMode": "event_direction",
+      "prompt": "event",
+      "targets": [
+        {
+          "field": "year",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Jahreszahl eintippen…",
+      "items": [
+        {
+          "event": "Gründung Roms (Mythos)",
+          "year": "-753"
+        },
+        {
+          "event": "Tod Alexanders d. Gr.",
+          "year": "-323"
+        },
+        {
+          "event": "Ermordung Caesars",
+          "year": "-44"
+        },
+        {
+          "event": "Varusschlacht",
+          "year": "9"
+        },
+        {
+          "event": "Untergang Westroms",
+          "year": "476"
+        },
+        {
+          "event": "Kaiserkrönung Karls d. Gr.",
+          "year": "800"
+        },
+        {
+          "event": "Schlacht bei Hastings",
+          "year": "1066"
+        },
+        {
+          "event": "Magna Carta",
+          "year": "1215"
+        },
+        {
+          "event": "Buchdruck (Gutenberg)",
+          "year": "1450"
+        },
+        {
+          "event": "Eroberung Konstantinopels",
+          "year": "1453"
+        },
+        {
+          "event": "Kolumbus erreicht Amerika",
+          "year": "1492"
+        },
+        {
+          "event": "Luthers 95 Thesen",
+          "year": "1517"
+        },
+        {
+          "event": "Beginn 30-jähriger Krieg",
+          "year": "1618"
+        },
+        {
+          "event": "Westfälischer Frieden",
+          "year": "1648"
+        },
+        {
+          "event": "US-Unabhängigkeitserklärung",
+          "year": "1776"
+        },
+        {
+          "event": "Französische Revolution",
+          "year": "1789"
+        }
+      ]
+    },
+    {
+      "id": "moderne",
+      "title": "19. & 20. Jahrhundert",
+      "layout": "grid-4",
+      "dynamicMode": "event_direction",
+      "prompt": "event",
+      "targets": [
+        {
+          "field": "year",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Jahreszahl eintippen…",
+      "items": [
+        {
+          "event": "Wiener Kongress",
+          "year": "1815"
+        },
+        {
+          "event": "Märzrevolution",
+          "year": "1848"
+        },
+        {
+          "event": "Reichsgründung (DE)",
+          "year": "1871"
+        },
+        {
+          "event": "Beginn 1. Weltkrieg",
+          "year": "1914"
+        },
+        {
+          "event": "Oktoberrevolution",
+          "year": "1917"
+        },
+        {
+          "event": "Ende 1. Weltkrieg",
+          "year": "1918"
+        },
+        {
+          "event": "Schwarzer Freitag",
+          "year": "1929"
+        },
+        {
+          "event": "Machtergreifung Hitlers",
+          "year": "1933"
+        },
+        {
+          "event": "Beginn 2. Weltkrieg",
+          "year": "1939"
+        },
+        {
+          "event": "Ende 2. Weltkrieg",
+          "year": "1945"
+        },
+        {
+          "event": "Gründung BRD & DDR",
+          "year": "1949"
+        },
+        {
+          "event": "Bau der Berliner Mauer",
+          "year": "1961"
+        },
+        {
+          "event": "Erste Mondlandung",
+          "year": "1969"
+        },
+        {
+          "event": "Fall der Berliner Mauer",
+          "year": "1989"
+        },
+        {
+          "event": "Deutsche Wiedervereinigung",
+          "year": "1990"
+        },
+        {
+          "event": "Euro-Bargeldeinführung",
+          "year": "2002"
+        }
+      ]
+    },
+    {
+      "id": "intl_events",
+      "title": "Internationale Events",
+      "layout": "grid-4",
+      "dynamicMode": "event_direction",
+      "prompt": "event",
+      "targets": [
+        {
+          "field": "year",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Jahreszahl eintippen…",
+      "items": [
+        {
+          "event": "Ende der Sklaverei (USA)",
+          "year": "1865"
+        },
+        {
+          "event": "Meiji-Restauration (Japan)",
+          "year": "1868"
+        },
+        {
+          "event": "Eröffnung Panamakanal",
+          "year": "1914"
+        },
+        {
+          "event": "Gründung der UNO",
+          "year": "1945"
+        },
+        {
+          "event": "Unabhängigkeit Indiens",
+          "year": "1947"
+        },
+        {
+          "event": "Gründung Israels",
+          "year": "1948"
+        },
+        {
+          "event": "Gründung VR China",
+          "year": "1949"
+        },
+        {
+          "event": "Römische Verträge (EWG)",
+          "year": "1957"
+        },
+        {
+          "event": "Kubakrise",
+          "year": "1962"
+        },
+        {
+          "event": "Ölkrise",
+          "year": "1973"
+        },
+        {
+          "event": "Tschernobyl-Katastrophe",
+          "year": "1986"
+        },
+        {
+          "event": "Zerfall der Sowjetunion",
+          "year": "1991"
+        },
+        {
+          "event": "Ende der Apartheid (SA)",
+          "year": "1994"
+        },
+        {
+          "event": "Anschläge 11. September",
+          "year": "2001"
+        },
+        {
+          "event": "Weltfinanzkrise",
+          "year": "2008"
+        },
+        {
+          "event": "Brexit-Vollzug",
+          "year": "2020"
+        }
+      ]
+    },
+    {
+      "id": "kriege",
+      "title": "Kriege",
+      "layout": "wide-2",
+      "prompt": "name",
+      "targets": [
+        {
+          "field": "countries",
+          "match": "list",
+          "prefix": "🌍 ",
+          "maxShow": 2
+        },
+        {
+          "field": "period",
+          "match": "list",
+          "prefix": "📅 "
+        },
+        {
+          "field": "deaths",
+          "match": "list",
+          "prefix": "✝ "
+        }
+      ],
+      "placeholder": "Land, Zeitraum (1939-1945) oder Tote…",
+      "items": [
+        {
+          "name": "Dreißigjähriger Krieg",
+          "countries": "Heiliges Römisches Reich, Schweden, Frankreich, Spanien",
+          "period": "1618-1648",
+          "deaths": "6 Mio, 6000000, 6"
+        },
+        {
+          "name": "Siebenjähriger Krieg",
+          "countries": "Preußen, Großbritannien, Österreich, Frankreich, Russland",
+          "period": "1756-1763",
+          "deaths": "1 Mio, 1000000, 1"
+        },
+        {
+          "name": "Napoleonische Kriege",
+          "countries": "Frankreich, Großbritannien, Preußen, Russland, Österreich",
+          "period": "1803-1815",
+          "deaths": "5 Mio, 5000000, 5"
+        },
+        {
+          "name": "US-Bürgerkrieg",
+          "countries": "USA, Nordstaaten, Südstaaten, Konföderierte",
+          "period": "1861-1865",
+          "deaths": "620000, 0.6 Mio, 620k"
+        },
+        {
+          "name": "Deutsch-Franz. Krieg",
+          "countries": "Deutschland, Preußen, Frankreich",
+          "period": "1870-1871",
+          "deaths": "180000, 180k"
+        },
+        {
+          "name": "Erster Weltkrieg",
+          "countries": "Deutschland, Österreich, Frankreich, Großbritannien, Russland, USA",
+          "period": "1914-1918",
+          "deaths": "17 Mio, 20 Mio, 17, 20"
+        },
+        {
+          "name": "Zweiter Weltkrieg",
+          "countries": "Deutschland, USA, Sowjetunion, Großbritannien, Japan, China",
+          "period": "1939-1945",
+          "deaths": "60 Mio, 70 Mio, 60, 70"
+        },
+        {
+          "name": "Koreakrieg",
+          "countries": "Nordkorea, Südkorea, USA, China",
+          "period": "1950-1953",
+          "deaths": "3 Mio, 2.5 Mio, 3"
+        },
+        {
+          "name": "Vietnamkrieg",
+          "countries": "Vietnam, Nordvietnam, Südvietnam, USA",
+          "period": "1955-1975",
+          "deaths": "3 Mio, 2 Mio, 3"
+        },
+        {
+          "name": "Iran-Irak-Krieg",
+          "countries": "Iran, Irak",
+          "period": "1980-1988",
+          "deaths": "1 Mio, 1000000, 1"
+        },
+        {
+          "name": "Irakkrieg",
+          "countries": "USA, Irak, Großbritannien",
+          "period": "2003-2011",
+          "deaths": "500000, 0.5 Mio, 500k"
+        },
+        {
+          "name": "Russland-Ukraine-Krieg",
+          "countries": "Russland, Ukraine",
+          "period": "2022-heute",
+          "deaths": "500000, 500k"
+        }
+      ]
+    },
+    {
+      "id": "persoenlichkeiten",
+      "title": "Berühmte Persönlichkeiten",
+      "layout": "photo-3",
+      "prompt": "photo",
+      "photoIcon": "👤",
+      "targets": [
+        {
+          "field": "name",
+          "match": "list"
+        },
+        {
+          "field": "life",
+          "match": "list"
+        }
+      ],
+      "placeholder": "Name oder Lebensdaten (1879-1955)…",
+      "items": [
+        {
+          "name": "Julius Caesar, Caesar",
+          "life": "-100--44, 100-44",
+          "wiki": "Gaius_Iulius_Caesar"
+        },
+        {
+          "name": "Kleopatra",
+          "life": "-69--30, 69-30",
+          "wiki": "Kleopatra_VII."
+        },
+        {
+          "name": "Karl der Große",
+          "life": "747-814, 748-814",
+          "wiki": "Karl_der_Große"
+        },
+        {
+          "name": "Leonardo da Vinci, da Vinci",
+          "life": "1452-1519",
+          "wiki": "Leonardo_da_Vinci"
+        },
+        {
+          "name": "Martin Luther, Luther",
+          "life": "1483-1546",
+          "wiki": "Martin_Luther"
+        },
+        {
+          "name": "Galileo Galilei, Galilei",
+          "life": "1564-1642",
+          "wiki": "Galileo_Galilei"
+        },
+        {
+          "name": "Isaac Newton, Newton",
+          "life": "1643-1727",
+          "wiki": "Isaac_Newton"
+        },
+        {
+          "name": "Napoleon Bonaparte, Napoleon",
+          "life": "1769-1821",
+          "wiki": "Napoleon_Bonaparte"
+        },
+        {
+          "name": "Abraham Lincoln, Lincoln",
+          "life": "1809-1865",
+          "wiki": "Abraham_Lincoln"
+        },
+        {
+          "name": "Charles Darwin, Darwin",
+          "life": "1809-1882",
+          "wiki": "Charles_Darwin"
+        },
+        {
+          "name": "Otto von Bismarck, Bismarck",
+          "life": "1815-1898",
+          "wiki": "Otto_von_Bismarck"
+        },
+        {
+          "name": "Marie Curie, Curie",
+          "life": "1867-1934",
+          "wiki": "Marie_Curie"
+        },
+        {
+          "name": "Mahatma Gandhi, Gandhi",
+          "life": "1869-1948",
+          "wiki": "Mohandas_Karamchand_Gandhi"
+        },
+        {
+          "name": "Winston Churchill, Churchill",
+          "life": "1874-1965",
+          "wiki": "Winston_Churchill"
+        },
+        {
+          "name": "Albert Einstein, Einstein",
+          "life": "1879-1955",
+          "wiki": "Albert_Einstein"
+        },
+        {
+          "name": "Nelson Mandela, Mandela",
+          "life": "1918-2013",
+          "wiki": "Nelson_Mandela"
+        }
+      ]
+    }
+  ]
+}
